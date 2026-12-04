@@ -1,20 +1,24 @@
+# PsychoMatic 1.0.3
+
+- Report CFA AIC, BIC and sample-size adjusted BIC (SABIC) from lavaan in
+  console, Word and Excel output for ML and MLR, retaining raw precision.
+  Other estimators omit this table and its explanatory note entirely.
+- Evaluate bifactor-specific omega (omega_hs) against the descriptive .30
+  reference instead of .70; retain .70 for general hierarchical omega.
+- Interpret bifactor dimensionality jointly using omega_h, ECV and PUC,
+  with cautious group-specific conclusions and references to Dominguez-Lara
+  and Rodriguez (2017). These heuristics do not prove unidimensionality or
+  justify subscale scores on their own.
+
 # PsychoMatic 1.0.2
 
-- Audit numerical comparisons throughout the test suite after CRAN's additional
-  MKL review exposed an exact comparison between independent IRT fits.
-  Computed numerical evidence now uses explicit tolerances of 1e-8 for direct
-  calculations and 1e-7 for selected independently optimized fits. Exact checks
-  remain for discrete contracts, RNG state, input preservation and object return
-  identity. Precision tests for transporting supplied values are distinguished
-  from tests of statistical calculations.
-- Make two DIF regression comparisons portable across BLAS implementations,
-  including Intel MKL 2026.2.0, by allowing numerical roundoff at a tolerance
-  of 1e-8 instead of requiring bitwise equality between independent GLM fits.
-  The initial 1e-12 tolerance remained too strict for small likelihood-ratio
-  statistics under MKL; the revised tolerance is close to the test framework's
-  default and accepts the roundoff reported during CRAN's resubmission review.
-  Matching scores remain checked exactly. Result structure, labels and logical
-  decisions retain their exact comparison semantics.
+- Use explicit numerical tolerances throughout statistical regression tests:
+  1e-8 for direct calculations and 1e-7 for selected independently optimized
+  fits. This accommodates floating-point roundoff across BLAS implementations,
+  including Intel MKL, in IRT, DIF and other psychometric workflows.
+- Retain exact checks for labels, structure, logical decisions, RNG state,
+  unchanged inputs and returned-object identity. Precision checks for supplied
+  values continue to verify preservation without statistical re-estimation.
 - Statistical algorithms, stored numerical precision, public APIs and dependency
   requirements are unchanged from 1.0.1.
 

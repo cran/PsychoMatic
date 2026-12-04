@@ -1,8 +1,8 @@
-32335c1c7560a3417fe00eedb89104fc *DESCRIPTION
+9ed0623e5ce18e8c044585ab2e905e76 *DESCRIPTION
 cf8fd8537c815834db63fe8c0d134497 *LICENSE.note
 86b567effec3e5a8d8abfea6bb5f4f65 *NAMESPACE
-93ee09aefd79dd58e23eedb20f795a4e *NEWS.md
-19a416c50f5c163d1f2744242ae321fb *R/CFA_AUTO.R
+8d990b18f597b2367f3e0456151cdfb4 *NEWS.md
+6de7c2e8885f9865239797a04764b36b *R/CFA_AUTO.R
 75331d9d85274c7f61301317265e9a55 *R/CORMAT.R
 50abb36851923088051dce73e0771583 *R/DESC_AUTO.R
 29a5229ab3aa705908958167d3b9add8 *R/EFA_AUTO.R
@@ -12,7 +12,8 @@ bae0e168763dfcd39f7e287333908096 *R/ESEM_AUTO.R
 5f5214b35c54725f80835b47aeb481fc *R/PsychoMatic-package.R
 abc73f43113930040b375265edadec35 *R/audit_report.R
 551fd5d9b1793965d43cd97ce11772c3 *R/cfa_estimator.R
-8d21612d563967607b28ba80a3907ea9 *R/cfa_helpers.R
+eafe4fbeec1d044fcf7e66b87a9ef501 *R/cfa_helpers.R
+442c4bc9051408bc94f759368531c441 *R/cfa_interpretation.R
 63b86125ae091e2f693a7e0e617a13aa *R/cfa_methods.R
 3d108c781bdd2b9702172936380168e5 *R/cormat_selection.R
 594bb472069dd8d2afe52d633ea7a354 *R/demo_data_helpers.R
@@ -38,15 +39,14 @@ f3ef97a5963b4e33803adef9f11f085e *R/network_invariance.R
 6f1e3d0b70059311b011ef05cde68ea9 *R/network_report.R
 408e81e1e6aa7e89e7c38d5c6da7ab33 *R/network_uva.R
 4800bea378b0c6ecd8734ec8062d228c *R/ordinal_invariance_auto.R
-944d241da4a26803b50f350717274245 *R/presentation.R
+71a84b3f5eee2699339bd015bf326ae1 *R/presentation.R
 2a57d414cd6b68e81f8632a478679665 *R/psychomatic_contracts.R
 13bf5646056b09891202ffe1bab3a3ce *R/reference_format.R
 81462b8ba44c1bf684f43b8feb5cdbd3 *R/reliability_auto.R
 bdc48aac3f24f3ff616be508e7007c1e *R/reliability_items.R
 bbb65042bd9e95ca6f5f620be76754dc *R/report_tools.R
 05bf2ba5fff8f0e14a9da1a51321ce84 *R/spec_tools.R
-03bddd30772b6e45a8a2e6bce8d638a3 *R/tidy_summaries.R
-87cd3b898fb6b3168e0bb4fa5fe4b342 *README.md
+9a1b49f9465ef439e8cac01352b496e1 *R/tidy_summaries.R
 6af8e7644a2c366a25339b1923c9a048 *build/partial.rdb
 56f66775f623ebd33be5242dd103be8e *build/vignette.rds
 81e76601dd62c3c33806ff735d7115f9 *inst/doc/alignment-invariance.R
@@ -83,7 +83,7 @@ e3d144a2379d95a619604921b281aa24 *inst/examples/EXAMPLE_ORDINAL_INVARIANCE_AUTO.
 64ddeeeedd91cc647f712bb8cef0aba3 *inst/examples/EXAMPLE_RELIABILITY_AUTO.R
 f4427f9fa3c62aea5eeb529cc6029fe1 *inst/examples/EXAMPLE_SPEC_CHECK_SCORING.R
 c3c91da1b9bbca23480c626aa6c993ab *man/PsychoMatic-package.Rd
-a56151b10637be7fd45d52d3c11f6cd8 *man/cfa_auto.Rd
+32c6ba9825d71790c835ecdb9b1655d7 *man/cfa_auto.Rd
 1d628a0fdce22f34939208a9e199960b *man/compare_models_auto.Rd
 916e47a9ec13df423bfa63dfaed511e8 *man/cormat.Rd
 1a9e9f004c9c74a974f5fe2463c4aa48 *man/desc_auto.Rd
@@ -145,6 +145,7 @@ c51a2b4b34b0de75322fdedd0d99811c *tests/testthat/helper-ordinal-identification.R
 4e2800bc77eb6562631a96313e89ccd5 *tests/testthat/helper-test-tiers.R
 3453d2d7b169e72d94085419d2ac60fd *tests/testthat/test-alignment-regressions.R
 42b2f5642819ab6e5f59c1cf8822aeaa *tests/testthat/test-audit-report-regressions.R
+21f9f10ad3dc650fe6c1b2d0853af1a5 *tests/testthat/test-cfa-103.R
 e662341882deb8b5578795a3d647f46c *tests/testthat/test-coefficient-interpretation.R
 33387b6e3393f1401d890fb513244c3a *tests/testthat/test-comparison-estimator.R
 338ac1976ed5c1346dae1853e4b8b46a *tests/testthat/test-console-workflow.R
